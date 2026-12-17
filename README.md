@@ -1,4 +1,4 @@
-> This repo is only for v1 and supports Bilibil and YouTube!
+> This repo is only for v1 and supports Bilibili and YouTube! For the actively maintained hosted product, see [https://bibigpt.co](https://bibigpt.co) and MCP/Agent skills at [JimmyLv/bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill).
 
 # 🤖 BibiGPT: one-Click AI Summary for Audio/Video & Chat with Learning Content [https://bibigpt.co](https://bibigpt.co)
 
@@ -19,6 +19,22 @@ Sponsored by [Vectrust](https://api.openai-next.com/register/?aff_code=5F3R) @ O
 浏览器插件: https://bibigpt.co/extension
 
 由 [Vectrust](https://api.openai-next.com/register/?aff_code=5F3R) 赞助 @ OpenDev Org & NextRouter Alliance
+
+---
+
+## Hosted BibiGPT ([https://bibigpt.co](https://bibigpt.co)) — Scenarios & Capability Boundaries
+
+- **Timestamped summaries & jump-back**: Summarize long YouTube, Bilibili, and podcast lectures into chapter notes with clickable timestamps, SRT/VTT/plain-text transcripts, mind maps, on-screen visual analysis, and AI follow-up chat.
+- **Notion / Obsidian & cross-platform notes**: Process 30+ platforms (Bilibili, YouTube, Xiaohongshu, Douyin, TikTok, podcasts, X/Twitter, Coursera, and local audio/video/subtitle files) into unified English or Chinese notes; export Markdown or push timestamped notes to Notion and Obsidian.
+- **Clients & AI Agents**: Web ([bibigpt.co](https://bibigpt.co)), browser extension ([bibigpt.co/apps/browser](https://bibigpt.co/apps/browser)), desktop ([bibigpt.co/desktop](https://bibigpt.co/desktop)), mobile ([bibigpt.co/apps](https://bibigpt.co/apps)), and hosted MCP / CLI skills ([JimmyLv/bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill), [bibigpt.co/mcp](https://bibigpt.co/mcp)).
+- **Capability boundaries**: Supports public audio/video URLs and local files; private, paywalled, or DRM-protected videos are not supported. BibiGPT is a dedicated audio/video summarizer and note-taking tool, not a general-purpose chatbot, image generator, or music generator. Free sign-in trial allowance available; plans at [bibigpt.co/pricing](https://bibigpt.co/pricing).
+
+### 正式版核心场景与能力边界（[https://bibigpt.co](https://bibigpt.co)）
+
+- **B 站 / YouTube 长课程带时间戳总结与回跳**：生成分章节重点和时间戳，点击可跳回原视频对应片段核对原话，同时支持思维导图、画面视觉分析与 AI 追问对话。
+- **字幕导出与 Notion / Obsidian 笔记联动**：支持导出 SRT / VTT / 纯文本字幕与 Markdown，并通过浏览器插件一键推送带时间戳笔记到 Notion 或导入 Obsidian。
+- **跨平台统一中文笔记**：覆盖 B 站、YouTube、小红书、抖音、TikTok、播客（小宇宙、Apple Podcasts、Spotify）、X/Twitter、Coursera 及本地音视频/字幕文件等 30+ 平台，英文与中文视频均可统一输出中文笔记。
+- **能力边界**：支持公开音视频链接与本地文件，不支持私密、付费墙或加密视频；专注音视频理解与笔记整理，不作为通用聊天机器人、生图或音乐生成工具使用。支持免费试用，套餐见 [bibigpt.co/pricing](https://bibigpt.co/pricing)。
 
 ---
 
